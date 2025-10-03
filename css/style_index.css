@@ -1,0 +1,46 @@
+/* Header */
+
+header {
+
+  background-color: #1e3a5f;
+
+  /* couleur de fond bleu foncé */
+
+  color: #64a817;
+
+  /* couleur du texte dans le header (blanc) */
+
+}
+
+header > h1 {
+    text-align: center;
+}
+
+
+/* Style des liens directs dans le header */
+a {
+  color: #ffffff;
+  /* couleur du lien par défaut : blanc */
+}
+
+/* Style lorsque l'utilisateur survole le lien */
+a:hover {
+  color: #ffcc00;
+  /* couleur du lien au survol : jaune vif pour contraste */
+}
+
+/* Style des liens visités (déjà cliqués) dans le header */
+a:visited {
+  color: #ed0606;
+  /* couleur du lien après qu'il a été visité : gris clair */
+}
+
+footer {
+
+    background-color: #000000;
+    color: #ffffff;
+}
+
+footer > p{
+    text-align: center;
+}
